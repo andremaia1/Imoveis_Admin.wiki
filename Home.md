@@ -39,7 +39,7 @@ seja, em compras, vendas e alugueis; permitindo que ela possa controlar suas aç
 
 * Analisar o que o usuário necessita
 * Criar diagramas (casos de uso e ER)
-* Aprofundar conhecimento em PHP/Laravel e Android
+* Aprofundar conhecimento nas tecnologias (PHP/Laravel e Android)
 * Desenvolver o sistema (web)
 * Desenvolver web service para acesso pelo app
 * Desenvolver o app Android
@@ -54,17 +54,17 @@ seja, em compras, vendas e alugueis; permitindo que ela possa controlar suas aç
 
 * [RF 001] O usuário poderá visualizar lista de imóveis
 * [RF 002] O usuário poderá visualizar lucro gerado
-* [RF 003] O usuário poderá realizar/visualizar compras
-* [RF 004] O usuário poderá realizar/visualizar vendas
-* [RF 005] O usuário poderá realizar/visualizar locações
-* [RF 006] O usuário poderá cadastrar/alterar/visualizar dados de um imóvel
-* [RF 007] O usuário poderá cadastrar/alterar/visualizar dados de um inquilino
+* [RF 003] O usuário poderá gerenciar compras
+* [RF 004] O usuário poderá gerenciar vendas
+* [RF 005] O usuário poderá gerenciar locações
+* [RF 006] O usuário poderá gerenciar dados de um imóvel
+* [RF 007] O usuário poderá gerenciar dados de um inquilino
 * [RF 008] O usuário poderá alterar status de imóvel (ocupado, desocupado)
 * [RF 009] O usuário poderá controlar pagamentos (se estão em dia)
-* [RF 010] O usuário poderá enviar relatórios de erros/bugs ao administrador
+* [RF 010] O usuário poderá enviar relatórios de erros/bugs ao administrador/desenvolvedor
 * [RF 011] O administrador poderá visualizar as informações dos usuários (nome, telefone, email)
 * [RF 012] O administrador poderá receber relatórios de erros dos usuários
-* [RF 013] O administrador poderá cadastrar/alterar/visualizar dados de outro administrador
+* [RF 013] O administrador poderá gerenciar dados de outro administrador
 
 ### Não-funcionais
 
@@ -92,10 +92,10 @@ seja, em compras, vendas e alugueis; permitindo que ela possa controlar suas aç
 			<td>Dez</td>
 		</tr>
 <tr>
-			<td>Analisar o que o usuário necessita</td>
+			<td>Levantar requisitos de usuário</td>
                         <td>0</td>
                         <td>0</td>
-                        <td>0</td>
+                        <td></td>
                         <td></td>
                         <td></td>
 			<td></td>
@@ -106,7 +106,7 @@ seja, em compras, vendas e alugueis; permitindo que ela possa controlar suas aç
 		</tr>
 <tr>
 			<td>Criar diagramas (casos de uso e ER)</td>
-                        <td>0</td>
+                        <td></td>
                         <td>0</td>
                         <td>0</td>
                         <td></td>
@@ -252,12 +252,12 @@ seja, em compras, vendas e alugueis; permitindo que ela possa controlar suas aç
                         <td></td>
                         <td></td>
                         <td></td>
-                        <td></td>
-                        <td></td>
+                        <td>0</td>
+                        <td>0</td>
 			<td>0</td>
-			<td>0</td>
-			<td>0</td>
-			<td>0</td>
+			<td></td>
+			<td></td>
+			<td></td>
 			<td></td>
 		</tr>
 <tr>
