@@ -71,7 +71,7 @@ seja, em compras, vendas e alugueis; permitindo que ela possa controlar suas aç
 * [RNF 001] O servidor que hospeda o sistema deverá utilizar o framework Laravel 5
 * [RNF 002] O servidor que hospeda o sistema deverá utilizar o Bootstrap 4
 * [RNF 003] O aplicativo deverá estar sincronizado com o sistema web
-* [RNF 004] O aplicativo deverá ter acesso a internet
+* [RNF 004] O sistema deverá ter acesso a internet
 * [RNF 005] O usuário necessitará autenticação para acesso
 
 ## Cronograma
