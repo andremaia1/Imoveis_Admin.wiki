@@ -279,5 +279,5 @@ seja, em compras, vendas e alugueis; permitindo que ela possa controlar suas aç
 Legenda:
 
 * X : Tarefa concluída
-* 0 : Tarefa em andamento
+* O : Tarefa em andamento
 * ! : Tarefa em atraso
