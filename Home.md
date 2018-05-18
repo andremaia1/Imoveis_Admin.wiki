@@ -61,19 +61,24 @@ A seguir é apresentado os objetivos específicos do projeto:
 
 A seguir estão os requisitos funcionais do sistema:
 
-* [RF 001] O usuário poderá visualizar lista de imóveis
-* [RF 002] O usuário poderá visualizar lucro gerado
-* [RF 003] O usuário poderá gerenciar compras
-* [RF 004] O usuário poderá gerenciar vendas
+* [RF 001] O usuário poderá gerenciar os dados dos seus imóveis
+* [RF 002] O usuário poderá visualizar o lucro gerado
+* [RF 003] O usuário poderá gerenciar transações (compras e vendas)
+* [RF 004] O usuário poderá gerenciar compradores e vendedores
 * [RF 005] O usuário poderá gerenciar locações
 * [RF 006] O usuário poderá gerenciar dados de um imóvel
-* [RF 007] O usuário poderá gerenciar dados de um inquilino
+* [RF 007] O usuário poderá gerenciar dados de um locador (inquilino, empresa)
+* [RF 010] O usuário poderá gerenciar os fiadores dos inquilinos
 * [RF 008] O usuário poderá alterar status de imóvel (ocupado, desocupado)
 * [RF 009] O usuário poderá controlar pagamentos (se estão em dia)
-* [RF 010] O usuário poderá enviar relatórios de erros/bugs ao administrador/desenvolvedor
-* [RF 011] O administrador poderá visualizar as informações dos usuários (nome, telefone, email)
-* [RF 012] O administrador poderá receber relatórios de erros dos usuários
-* [RF 013] O administrador poderá gerenciar dados de outro administrador
+* [RF 010] O usuário poderá gerenciar condomínios
+* [RF 011] O usuário poderá gerenciar as imobiliárias responsáveis pelos condomínios
+* [RF 012] O usuário poderá gerenciar as despesas geradas pelos imóveis
+* [RF 013] O usuário poderá gerenciar as multas geradas por atraso de pagamento ou cancelamento de contrato
+* [RF 014] O usuário poderá enviar relatórios de erros/bugs ao administrador/desenvolvedor
+* [RF 015] O administrador poderá visualizar as informações dos usuários (nome, telefone, email)
+* [RF 016] O administrador poderá receber relatórios de erros dos usuários
+* [RF 017] O administrador poderá gerenciar dados de outro administrador
 
 ### Não-Funcionais
 
