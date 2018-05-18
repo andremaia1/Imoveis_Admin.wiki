@@ -59,7 +59,7 @@ A seguir é apresentado os objetivos específicos do projeto:
 
 ### Funcionais
 
-A seguir estão os requisitos funcionais do sistema:
+A seguir está a lista dos requisitos funcionais do sistema:
 
 * [RF 001] O usuário visualizar a lista dos seus imóveis
 * [RF 002] O usuário poderá visualizar o lucro gerado
@@ -95,6 +95,36 @@ A seguir estão os requisitos não-funcionais do sistema:
 ### Casos de Uso
 
 ### Entidade Relacionamento
+
+## Linguagens e Tecnologias do Projeto
+
+### Linguagens
+
+* [Java 8](https://www.java.com/pt_BR/)
+
+* [PHP 7.2.3](https://secure.php.net/)
+
+* [HTML 5](https://www.w3schools.com/html/)
+
+* [CSS](https://www.w3schools.com/css/)
+
+* [Javascript](https://www.javascript.com/)
+
+* [SQL](https://www.w3schools.com/sql/)
+
+### Tecnologias
+
+* [Apache 2.4.29](https://www.apache.org/)
+
+* [MySQL 10.1.31](https://www.mysql.com/)
+
+* [Laravel 5.6.17](https://laravel.com/)
+
+* [Bootstrap 4.1.0](https://getbootstrap.com/)
+
+* [JQuery 3.3.1](https://jquery.com/)
+
+* [Android 8.1](https://www.android.com/)
 
 ## Cronograma
 
