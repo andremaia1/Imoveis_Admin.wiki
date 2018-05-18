@@ -61,7 +61,7 @@ A seguir é apresentado os objetivos específicos do projeto:
 
 A seguir estão os requisitos funcionais do sistema:
 
-* [RF 001] O usuário poderá gerenciar os dados dos seus imóveis
+* [RF 001] O usuário visualizar a lista dos seus imóveis
 * [RF 002] O usuário poderá visualizar o lucro gerado
 * [RF 003] O usuário poderá gerenciar transações (compras e vendas)
 * [RF 004] O usuário poderá gerenciar compradores e vendedores
