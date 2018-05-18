@@ -2,7 +2,7 @@
 
 # **Imóveis Admin**
 
-## Sistema de gerenciamento de imóveis
+## Sistema de Gerenciamento de Imóveis
 
 **Curso:** Análise e Desenvolvimento de Sistemas
 
@@ -14,7 +14,7 @@
 
 ## Motivação/Justificativa
 
-O ramo imobiliário, além de ser um mercado altamente lucrativo, podemos dizer que é um ramo que 
+O ramo imobiliário, além de ser um mercado altamente lucrativo, pode-se dizer que é um ramo que 
 está sempre em alta, ou seja, que nunca "para", uma vez que muitas pessoas estão buscando novos 
 lares, outras se tornando independentes, outras montando negócios.
 Para atender essa demanda existem empresas denominadas imobiliárias, que servem de 
@@ -24,7 +24,7 @@ Enquanto isso, também há pessoas (físicas, não empresas) que atuam nesse ram
 profissional, obtendo lucros em cima de compras, vendas e alugueis de imóveis.
 Agora, fazendo uma relação desta área com a área da informática, há muitos sistemas 
 desenvolvidos especificamente para as imobiliárias, porém há poucos (talvez muito poucos) 
-voltados para aqueles que trabalham administrando os seus imóveis, no entanto, a criação de um 
+voltados para aqueles que trabalham administrando os seus imóveis de forma **autônoma**, no entanto, a criação de um 
 sistema (possivelmente para um cliente específico) que realizasse essa função seria 
 interessante, uma vez que essas pessoas costumam utilizar blocos de papel para este fim, o que é um meio muito menos preciso e eficaz para controlar essas ações.
 
@@ -32,25 +32,33 @@ interessante, uma vez que essas pessoas costumam utilizar blocos de papel para e
 
 ### Geral
 
-Desenvolver um sistema web e um aplicativo Android para pessoas que atuam no gerenciamento de imóveis, ou 
+Desenvolver um sistema web e um aplicativo _Android_ para pessoas que atuam no gerenciamento de imóveis, ou 
 seja, em compras, vendas e alugueis; permitindo que ela possa controlar suas ações e seu lucro de forma prática e eficaz.
 
 ### Específicos
 
-* Analisar o que o usuário necessita
-* Criar diagramas (casos de uso e ER)
-* Aprofundar conhecimento nas tecnologias (PHP/Laravel e Android)
-* Desenvolver o sistema (web)
-* Desenvolver web service para acesso pelo app
-* Desenvolver o app Android
+A seguir é apresentado os objetivos específicos do projeto:
+
+* Levantar requisitos de usuário
+* Criar diagramas (casos de uso e _ER_)
+* Aprofundar conhecimento nas tecnologias (_PHP/Laravel_ e _Android_)
+* Desenvolver área administrativa do sistema
+* Desenvolver _CRUDs_ do sistema
+* Desenvolver relações entre entidades (chaves estrangeiras)
+* Hospedar o sistema na web
+* Desenvolver web service de leitura (_select_) para acesso pelo _app_
+* Desenvolver web service de gravação (_insert_) para acesso pelo _app_
+* Desenvolver as telas (_activies_) do _app Android_
+* Desenvolver o _back-end_ (conexão com web service) do _app Android_
 * Testar e corrigir bugs
 * Documentar o sistema
-* Hospedar o sistema na web
 * Escrever artigo
 
 ## Requisitos
 
 ### Funcionais
+
+A seguir estão os requisitos funcionais do sistema:
 
 * [RF 001] O usuário poderá visualizar lista de imóveis
 * [RF 002] O usuário poderá visualizar lucro gerado
@@ -66,13 +74,21 @@ seja, em compras, vendas e alugueis; permitindo que ela possa controlar suas aç
 * [RF 012] O administrador poderá receber relatórios de erros dos usuários
 * [RF 013] O administrador poderá gerenciar dados de outro administrador
 
-### Não-funcionais
+### Não-Funcionais
 
-* [RNF 001] O servidor que hospeda o sistema deverá utilizar o framework Laravel 5
-* [RNF 002] O servidor que hospeda o sistema deverá utilizar o Bootstrap 4
+A seguir estão os requisitos não-funcionais do sistema:
+
+* [RNF 001] O servidor que hospeda o sistema deverá utilizar o _framework Laravel 5_
+* [RNF 002] O servidor que hospeda o sistema deverá utilizar o _Bootstrap 4_
 * [RNF 003] O aplicativo deverá estar sincronizado com o sistema web
 * [RNF 004] O sistema deverá ter acesso a internet
 * [RNF 005] O usuário necessitará autenticação para acesso
+
+## Diagramas
+
+### Casos de Uso
+
+### Entidade Relacionamento
 
 ## Cronograma
 
@@ -93,8 +109,8 @@ seja, em compras, vendas e alugueis; permitindo que ela possa controlar suas aç
 		</tr>
 <tr>
 			<td>Levantar requisitos de usuário</td>
-                        <td>0</td>
-                        <td>0</td>
+                        <td>x</td>
+                        <td>x</td>
                         <td></td>
                         <td></td>
                         <td></td>
@@ -107,8 +123,8 @@ seja, em compras, vendas e alugueis; permitindo que ela possa controlar suas aç
 <tr>
 			<td>Criar diagramas (casos de uso e ER)</td>
                         <td></td>
-                        <td>0</td>
-                        <td>0</td>
+                        <td>x</td>
+                        <td>x</td>
                         <td></td>
                         <td></td>
 			<td></td>
@@ -149,8 +165,8 @@ seja, em compras, vendas e alugueis; permitindo que ela possa controlar suas aç
                         <td></td>
                         <td>0</td>
                         <td>0</td>
-                        <td>0</td>
-			<td>0</td>
+                        <td></td>
+			<td></td>
 			<td></td>
 			<td></td>
 			<td></td>
@@ -164,7 +180,20 @@ seja, em compras, vendas e alugueis; permitindo que ela possa controlar suas aç
                         <td>0</td>
                         <td>0</td>
 			<td>0</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+		</tr>
+<tr>
+			<td>Hospedar o sistema na web</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td>0</td>
+                        <td>0</td>
 			<td>0</td>
+			<td></td>
 			<td></td>
 			<td></td>
 			<td></td>
@@ -196,7 +225,7 @@ seja, em compras, vendas e alugueis; permitindo que ela possa controlar suas aç
 			<td></td>
 		</tr>
 <tr>
-			<td>Desenvolver as telas (activies) do app Android</td>
+	<td>Desenvolver as telas (activies) do app Android</td>
                         <td></td>
                         <td></td>
                         <td></td>
@@ -248,19 +277,6 @@ seja, em compras, vendas e alugueis; permitindo que ela possa controlar suas aç
 			<td></td>
 		</tr>
 <tr>
-			<td>Hospedar o sistema na web</td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td>0</td>
-                        <td>0</td>
-			<td>0</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-<tr>
 			<td>Escrever artigo</td>
                         <td></td>
                         <td></td>
@@ -279,5 +295,5 @@ seja, em compras, vendas e alugueis; permitindo que ela possa controlar suas aç
 Legenda:
 
 * X : Tarefa concluída
-* O : Tarefa em andamento
+* O : Período de realização da tarefa
 * ! : Tarefa em atraso
