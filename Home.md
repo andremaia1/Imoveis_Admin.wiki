@@ -22,6 +22,7 @@ intermediárias entre compradores e vendedores, locadores e locatários, facilit
 movimentação deste mercado.
 Enquanto isso, também há pessoas (físicas, não empresas) que atuam nesse ramo de forma 
 profissional, obtendo lucros em cima de compras, vendas e alugueis de imóveis.
+
 Agora, fazendo uma relação desta área com a área da informática, há muitos sistemas 
 desenvolvidos especificamente para as imobiliárias, porém há poucos (talvez muito poucos) 
 voltados para aqueles que trabalham administrando os seus imóveis de forma **autônoma**, no entanto, a criação de um 
