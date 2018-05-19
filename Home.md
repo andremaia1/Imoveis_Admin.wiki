@@ -96,7 +96,7 @@ A seguir estão os requisitos não-funcionais do sistema:
 
 A imagem abaixo apresenta o diagrama de casos de uso do projeto:
 
-![imagem_diagrama_casos_uso_tcc](https://user-images.githubusercontent.com/31461616/40262556-a8680558-5ade-11e8-8e01-a688b76c315b.png)
+![imagem_diagrama_casos_uso_tcc](https://user-images.githubusercontent.com/31461616/40263040-705b5624-5ae3-11e8-946e-fd761a91ce63.png)
 
 ### Entidade Relacionamento
 
