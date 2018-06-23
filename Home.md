@@ -33,6 +33,8 @@ interessante, uma vez que essas pessoas costumam utilizar blocos de papel para e
 
 A seguir é apresentada uma matéria do EXAME.com sobre as perspectivas do mercado imobiliário em 2018:
 
+* Perspectivas do mercado imobiliário em 2018
+
 Neste ano, a saúde do mercado imobiliário brasileiro foi afetada pela crise econômica. Para quem olha de fora, o setor dá sinais de que está cada vez mais complicado encontrar compradores para casas e apartamentos. Isso acontece por conta do endividamento da classe C, além das altas taxas de juros e da baixa oferta de crédito.
 
 O mercado imobiliário é um dos principais setores da economia e gera muitos empregos no país. Por isso, a perspectiva para 2018 é de que ele volte a receber novos investimentos.
