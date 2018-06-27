@@ -29,60 +29,6 @@ voltados para aqueles que trabalham administrando os seus alugueis de forma **au
 sistema (possivelmente para um cliente específico) que realizasse essa função seria 
 interessante, uma vez que essas pessoas costumam utilizar blocos de papel para este fim, o que é um meio muito menos preciso e eficaz para controlar essas ações.
 
-## Referencial Teórico
-
-A seguir é apresentada uma matéria do EXAME.com sobre as perspectivas do mercado imobiliário em 2018:
-
-* Perspectivas do mercado imobiliário em 2018
-
-Neste ano, a saúde do mercado imobiliário brasileiro foi afetada pela crise econômica. Para quem olha de fora, o setor dá sinais de que está cada vez mais complicado encontrar compradores para casas e apartamentos. Isso acontece por conta do endividamento da classe C, além das altas taxas de juros e da baixa oferta de crédito.
-
-O mercado imobiliário é um dos principais setores da economia e gera muitos empregos no país. Por isso, a perspectiva para 2018 é de que ele volte a receber novos investimentos.
-
-Então vamos falar sobre as perspectivas para o mercado imobiliário no ano de 2018. Apresentaremos as principais tendências apontadas por especialistas. Confira!
-
-* Mercado imobiliário de 2018
-
-Em tempos de crise, a tendência é de que o cidadão tenha mais cautela ao comprar. Dificilmente alguém compra sem antes pensar duas, três vezes. As pessoas avaliam muito ao se comprometer com grandes investimentos. Assim, o mercado imobiliário pode acabar esfriando seus ganhos.
-
-Agora, quando a economia retorna ao rumo de crescimento, com a retomada de empregos e a estabilização financeira, o mercado imobiliário começa a ser novamente ativado.
-
-Em nota, o Sindicato da Indústria da Construção Civil do Estado de São Paulo (SindusCon-SP) divulgou que está otimista com o crescimento do mercado imobiliário em 2018. Para o presidente do órgão, José Romeu Ferraz, a redução da taxa anual de juros básicos indica um aumento na atratividade das aplicações na caderneta de poupança, o que, por sua vez, amplia o acesso aos recursos de crédito imobiliário.
-
-A previsão é de que a taxa Selic baixe para 8% no próximo ano. Essa previsão teve impacto imediato no setor financeiro. Gilberto Abreu, diretor executivo de negócios imobiliários e investimento do Santander, por exemplo, demonstrou confiança na retomada de crescimento do mercado imobiliário do país e afirmou que o pior momento da crise no setor já passou.
-
-A recuperação do setor começou no segundo semestre deste ano, apesar de singela. Muito disso se deve ao programa Minha Casa Minha Vida, que registrou atualização de regras feita pelo Governo Federal. Agora, o limite da renda dos consumidores que podem adquirir uma propriedade pelo programa passou de R$ 6,5 mil para R$ 9 mil.
-
-Apesar da estagnação do mercado, algumas construtoras e incorporadoras estão conseguindo manter seus lançamentos em dia. Luiz Antônio França, presidente da Associação Brasileira de Incorporadoras Imobiliárias (Abrainc), acredita na possibilidade de retomada real do setor. No entanto, ele pondera que o crescimento depende de muitos fatores, como, por exemplo, maior estabilidade política no país. Além disso, é preciso que os impostos não aumentem, e é imperativo que o aumento da arrecadação venha a partir do crescimento da economia, e não do aumento da carga tributária.
-
-Um recente boletim de crédito do Banco Central divulgou que a concessão de financiamento imobiliário com recursos direcionados para pessoas jurídicas (empresas) caiu 51%, para R$ 1,058 bilhão em março de 2017, em comparação aos R$ 2,157 bilhões em março do ano passado. Isso aconteceu, pois a taxa inadimplência das pessoas jurídicas aumentou 1,4 percentual em um ano.
-
-Afinal, como vimos, se a taxa Selic cair para um patamar mais baixo, a poupança tende a ficar bem mais atrativa com a queda dos juros e produzir recursos para o setor imobiliário. No entanto, o setor imobiliário não deve depender apenas desse fator. É preciso endereçar outras fontes de captação, como, por exemplo, a letra imobiliária garantida (LIG).
-
-Em março de 2017, o volume de empréstimos com recursos da poupança para aquisição e construção de imóveis somou R$ 4,01 bilhões, crescimento de 36% no mês, mas 9,2% abaixo em relação ao mesmo mês de 2016, enquanto, no primeiro trimestre de 2017, os financiamentos imobiliários somaram R$ 10,06 bilhões, queda de 7,8% ao registrado no mesmo período do ano passado.
-
-Nesse cenário, é importante que as incorporadoras e as empresas de construção civil repensem suas estratégias para fechar negócios, pois não é certo que a taxa Selic vá chegar a um dígito ou que a crise financeira vá passar e a taxa de desemprego diminuir. A torcida e a tendência, como vimos, é que isso aconteça. Assim, as pessoas vão ficar menos receosas com o desemprego e poderão gerar financiamentos imobiliários de longo prazo.
-
-Outro ponto crucial para a economia do país são as eleições que acontecerão em 2018. O Brasil, passando por uma escolha política, precisa ponderar as estratégias financeiras, o que indica que muitos setores da economia podem renovar suas apostas nas novas tendências do setor.
-
-A inflação medida pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA) deve fechar 2017 em 3,2% e chegar a 4,3% em 2018, o que mostra que as perspectivas para o mercado imobiliário no próximo ano são otimistas. Afinal, a inflação reflete diretamente no poder de compra dos brasileiros e torna o investimento em imóveis mais atraente.
-
-Apesar da crise e estagnação financeira, o mercado está confiante em relação à queda nas taxas de juros e à inflação do país. Para 2018, caso aconteça, as taxas de juros sendo reduzidas favorecerão o poder de compra do consumidor, estimulando a aquisição de imóveis enquanto o momento está favorável.
-
-Além disso, a situação faz com que as incorporadoras pensem em estratégias para fechar negócios. Por isso, se você tem um negócio ligado a esse setor, como incorporadoras, imobiliárias ou fundos imobiliários, é importante estar preparado para a retomada do mercado, senão ainda neste ano, em 2018. Portanto, se prepare: você pode melhorar os processos internos, otimizar a produtividade de sua equipe, definir metas e objetivos e manter uma boa rede de parcerias.
-
-### Sistemas Similares
-
-A seguir são apresentados dois sistemas similares ao sistema que será desenvolvido, encontrados através de uma pesquisa feita no Google. Os dois sistemas têm como função a administração de imóveis e de locações, porém ambos são voltados para a utilização de empresas imobiliárias, e não de usuários comuns autônomos.
-
-* ImobziFree
-
-É um sistema gratuito para administração de imóveis, que permite o controle da imobiliária, desde o gerenciamento dos Contatos, Locações, Vendas até o Financeiro de modo completo.
-
-* Uniloc
-
-É um sistema que combina tecnologia e conhecimento do mercado imobiliário, e tem como função a administração das locações de imóveis pelas imobiliárias.
-
 ## Objetivos
 
 ### Geral
@@ -108,6 +54,36 @@ A seguir é apresentado os objetivos específicos do projeto:
 * Testar e corrigir bugs
 * Documentar o sistema
 * Escrever artigo
+
+## Referencial Teórico
+
+Em 2017, o mercado imobiliário brasileiro foi afetado pela crise econômica, havendo uma redução no 
+número de compradores devido ao endividamento da classe C, das altas taxas de juros e da baixa oferta 
+de crédito.
+
+Em tempos de crise, a tendência é que os cidadãos pensem várias vezes antes de fazer um grande investimento, o que afeta bastante o mercado imobiliário.
+
+Agora, quando a economia retorna ao rumo de crescimento, o mercado imobiliário também volta a crescer, como é o caso das previsões para 2018.
+
+Segundo o presidente do Sindicato da Indústria da Construção Civil do Estado de São Paulo (SindusCon-SP), José Romeu Ferraz, a redução da taxa anual de juros básicos pode contribuir na ampliação do acesso aos recursos de crédito imobiliário.
+
+A recuperação do setor imobiliário, que começou no segundo semestre de 2017, muito se deu ao programa Minha Casa Minha Vida, que registrou atualizações nos limites de renda para se poder ter uma casa, de R$ 6.5 mil para R$ 9 mil.
+
+Com a previsão de redução da taxa Selic para 2018, a poupança tende a ficar bem mais atrativa com a queda dos juros e produzir recursos para o setor imobiliário.
+
+Outro fator que pode contribuir para o aquecimento do mercado imobiliário em 2018 seria a redução da inflação de 4.3% a 3.2%, conforme o Índice Nacional de Preços ao Consumidor Amplo (IPCA). Isso se dá pelo fato de a inflação refletir diretamente no poder de compra dos brasileiros, e (consequentemente) no investimento em imóveis.
+
+### Sistemas Similares
+
+A seguir são apresentados dois sistemas similares ao sistema que será desenvolvido, encontrados através de uma pesquisa feita no Google. Os dois sistemas têm como função a administração de imóveis e de locações, porém ambos são voltados para a utilização de empresas imobiliárias, e não de usuários comuns autônomos, o que de fato os diferencia do sistema em desenvolvimento (Imoveis Admin).
+
+* ImobziFree
+
+É um sistema gratuito para administração de imóveis, que permite o controle da imobiliária, desde o gerenciamento dos Contatos, Locações, Vendas até o Financeiro de modo completo. Alguns dos recursos/benefícios que o sistema apresenta são: Cadastro de imóveis ilimitado, Controle de acesso do usuário, Controle de fila de corretores, Chat interno...
+
+* Uniloc
+
+É um sistema que combina tecnologia e conhecimento do mercado imobiliário, e tem como função a administração das locações de imóveis pelas empresas imobiliárias. Apresenta como características: Facilidade para seus clientes (emissão de segunda via), Comunicação com Bancos, Administração de outros contratos de serviços, Exportação para declaração do DIMOB...
 
 ## Requisitos
 
