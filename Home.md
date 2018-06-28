@@ -8,7 +8,7 @@
 
 **Discente:** André Maia Roveda da Silva
 
-**Orientador:** Prof. Me. Angelo Gonçalves da Luz
+**Orientador:** Me. Angelo Gonçalves da Luz
 
 **E-mail:** andremaia167@gmail.com
 
@@ -168,6 +168,50 @@ A seguir são listadas as tecnologias utilizadas no desenvolvimento do sistema:
 * [JQuery 3.3.1](https://jquery.com/)
 
 * [Android 8.1](https://www.android.com/)
+
+## Telas do Sistema
+
+A seguir são apresentadas algumas das telas que o sistema possui até o momento:
+
+* Tela de listagem de administradores:
+
+![print1tcc](https://user-images.githubusercontent.com/31461616/42012150-3124644c-7a6d-11e8-8d72-4339bcc36e46.png)
+
+***
+
+* Tela de listagem dos usuários na área administrativa:
+
+![print2tcc](https://user-images.githubusercontent.com/31461616/42012157-3859c7ca-7a6d-11e8-98fc-20ce5fd2ffc3.png)
+
+***
+
+* Tela de listagem de imóveis do usuário (haverá a adição de mais um campo):
+
+![print3tcc](https://user-images.githubusercontent.com/31461616/42012163-3cbcb386-7a6d-11e8-850d-0686af6cb013.png)
+
+***
+
+* Tela de visualização de um imóvel (será ajustada e com imagem do imóvel):
+
+![print4tcc](https://user-images.githubusercontent.com/31461616/42012178-46daf35a-7a6d-11e8-9beb-6433562d89a2.png)
+
+***
+
+* Tela de listagem das locações do usuário (o campo "locatário" está em branco até a implementação dos inquilinos):
+
+![print5tcc](https://user-images.githubusercontent.com/31461616/42012183-4cd3ba94-7a6d-11e8-9357-159ee5516a2c.png)
+
+***
+
+* Tela de formulário de cadastro da locação (terá os campos de inserção do inquilino/empresa):
+
+![print6tcc](https://user-images.githubusercontent.com/31461616/42012188-53439994-7a6d-11e8-849c-ec3ae8a0ed99.png)
+
+***
+
+* Tela de formulário de alteração da locação (terá os campos relacionados aos inquilinos/empresas):
+
+![print7tcc](https://user-images.githubusercontent.com/31461616/42012379-410db4c0-7a6e-11e8-9e4a-30fb167dc211.png)
 
 ## Cronograma
 
