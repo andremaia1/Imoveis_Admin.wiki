@@ -81,9 +81,13 @@ A seguir são apresentados dois sistemas similares ao sistema que será desenvol
 
 É um sistema gratuito para administração de imóveis, que permite o controle da imobiliária, desde o gerenciamento dos Contatos, Locações, Vendas até o Financeiro de modo completo. Alguns dos recursos/benefícios que o sistema apresenta são: Cadastro de imóveis ilimitado, Controle de acesso do usuário, Controle de fila de corretores, Chat interno...
 
+![printss1tcc](https://user-images.githubusercontent.com/31461616/42010729-7495e734-7a66-11e8-99b3-5e6a095b7a8b.png)
+
 * Uniloc
 
 É um sistema que combina tecnologia e conhecimento do mercado imobiliário, e tem como função a administração das locações de imóveis pelas empresas imobiliárias. Apresenta como características: Facilidade para seus clientes (emissão de segunda via), Comunicação com Bancos, Administração de outros contratos de serviços, Exportação para declaração do DIMOB...
+
+![printss2tcc](https://user-images.githubusercontent.com/31461616/42010736-7bff1c52-7a66-11e8-86a9-d8616723d523.png)
 
 ## Requisitos
 
@@ -124,17 +128,18 @@ A seguir estão os requisitos não-funcionais do sistema:
 
 A imagem abaixo apresenta o diagrama de casos de uso do projeto:
 
-![imagem_diagrama_casos_uso_tcc](https://user-images.githubusercontent.com/31461616/40263040-705b5624-5ae3-11e8-946e-fd761a91ce63.png)
+![imagemdiagramacasosusotcc](https://user-images.githubusercontent.com/31461616/42011159-98b86ff4-7a68-11e8-9cf6-94d879fb96d8.png)
 
 ### Entidade Relacionamento
 
 A imagem abaixo apresenta o diagrama entidade-relacionamento (ER) do projeto:
 
-![imagem_diagrama_er_tcc](https://user-images.githubusercontent.com/31461616/40264530-4f49adbe-5afc-11e8-9d74-82706e1dddc5.png)
-
+![imagemdiagramaer_tcc](https://user-images.githubusercontent.com/31461616/42011171-9e98093e-7a68-11e8-86f3-7f7ad8a40fbc.png)
 ## Linguagens e Tecnologias do Projeto
 
 ### Linguagens
+
+A seguir são listadas as linguagens de programação utilizadas no desenvolvimento do sistema:
 
 * [Java 8](https://www.java.com/pt_BR/)
 
@@ -149,6 +154,8 @@ A imagem abaixo apresenta o diagrama entidade-relacionamento (ER) do projeto:
 * [SQL](https://www.w3schools.com/sql/)
 
 ### Tecnologias
+
+A seguir são listadas as tecnologias utilizadas no desenvolvimento do sistema:
 
 * [Apache 2.4.29](https://www.apache.org/)
 
@@ -208,9 +215,9 @@ A imagem abaixo apresenta o diagrama entidade-relacionamento (ER) do projeto:
 <tr>
 			<td>Aprofundar conhecimento em PHP/Laravel e Android</td>
                         <td></td>
-                        <td>0</td>
-                        <td>0</td>
-                        <td>0</td>
+                        <td>x</td>
+                        <td>x</td>
+                        <td>x</td>
                         <td></td>
 			<td></td>
 			<td></td>
@@ -222,8 +229,8 @@ A imagem abaixo apresenta o diagrama entidade-relacionamento (ER) do projeto:
 			<td>Desenvolver área administrativa do sistema</td>
                         <td></td>
                         <td></td>
-                        <td>0</td>
-                        <td>0</td>
+                        <td>x</td>
+                        <td>x</td>
                         <td>0</td>
 			<td></td>
 			<td></td>
@@ -249,8 +256,8 @@ A imagem abaixo apresenta o diagrama entidade-relacionamento (ER) do projeto:
                         <td></td>
                         <td></td>
                         <td></td>
-                        <td>0</td>
-                        <td>0</td>
+                        <td>x</td>
+                        <td>x</td>
 			<td>0</td>
 			<td></td>
 			<td></td>
@@ -326,9 +333,9 @@ A imagem abaixo apresenta o diagrama entidade-relacionamento (ER) do projeto:
 			<td>Testar e corrigir bugs</td>
                         <td></td>
                         <td></td>
-                        <td>0</td>
-                        <td>0</td>
-                        <td>0</td>
+                        <td>x</td>
+                        <td>x</td>
+                        <td>x</td>
 			<td>0</td>
 			<td>0</td>
 			<td>0</td>
