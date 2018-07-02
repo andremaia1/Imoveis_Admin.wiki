@@ -134,7 +134,8 @@ A imagem abaixo apresenta o diagrama de casos de uso do projeto:
 
 A imagem abaixo apresenta o diagrama entidade-relacionamento (ER) do projeto:
 
-![imagemdiagramaer_tcc](https://user-images.githubusercontent.com/31461616/42011171-9e98093e-7a68-11e8-86f3-7f7ad8a40fbc.png)
+![imagem_diagrama_er_tcc](https://user-images.githubusercontent.com/31461616/42185068-06dc6950-7e1e-11e8-9a4e-8eb2f0199e56.png)
+
 ## Linguagens e Tecnologias do Projeto
 
 ### Linguagens
