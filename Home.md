@@ -57,6 +57,8 @@ A seguir é apresentado os objetivos específicos do projeto:
 
 ## Referencial Teórico
 
+### Mercado
+
 Em 2017, o mercado imobiliário brasileiro foi afetado pela crise econômica, havendo uma redução no 
 número de compradores devido ao endividamento da classe C, das altas taxas de juros e da baixa oferta 
 de crédito.
