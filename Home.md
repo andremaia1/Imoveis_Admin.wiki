@@ -42,14 +42,12 @@ A seguir é apresentado os objetivos específicos do projeto:
 
 * Levantar requisitos de usuário
 * Criar diagramas (casos de uso e _ER_)
-* Aprofundar conhecimento nas tecnologias (_PHP/Laravel_ e _Android_)
 * Desenvolver área administrativa do sistema
 * Desenvolver _CRUDs_ do sistema
-* Desenvolver relações entre entidades (chaves estrangeiras)
 * Hospedar o sistema na web
 * Desenvolver web service de leitura (_select_) para acesso pelo _app_
 * Desenvolver web service de gravação (_insert_) para acesso pelo _app_
-* Desenvolver as telas (_activies_) do _app Android_
+* Desenvolver as telas (_activities_) do _app Android_
 * Desenvolver o _back-end_ (conexão com web service) do _app Android_
 * Testar e corrigir bugs
 * Documentar o sistema
@@ -98,21 +96,20 @@ A seguir são apresentados dois sistemas similares ao sistema que será desenvol
 A seguir está a lista dos requisitos funcionais do sistema:
 
 * [RF 001] O usuário visualizar a lista dos seus imóveis
-* [RF 002] O usuário poderá visualizar o lucro gerado
-* [RF 003] O usuário poderá gerenciar locações
-* [RF 004] O usuário poderá gerenciar dados de um imóvel
-* [RF 005] O usuário poderá gerenciar dados de um locador (inquilino, empresa)
-* [RF 006] O usuário poderá gerenciar os fiadores dos inquilinos
-* [RF 007] O usuário poderá alterar status de imóvel (ocupado, desocupado)
-* [RF 008] O usuário poderá controlar pagamentos (se estão em dia)
-* [RF 009] O usuário poderá gerenciar condomínios
-* [RF 010] O usuário poderá gerenciar as imobiliárias responsáveis pelos condomínios
-* [RF 011] O usuário poderá gerenciar as despesas geradas pelos imóveis
-* [RF 012] O usuário poderá gerenciar as multas geradas por atraso de pagamento ou cancelamento de contrato
-* [RF 013] O usuário poderá enviar relatórios de erros/bugs ao administrador/desenvolvedor
-* [RF 014] O administrador poderá visualizar as informações dos usuários (nome, telefone, email)
-* [RF 015] O administrador poderá receber relatórios de erros dos usuários
-* [RF 016] O administrador poderá gerenciar dados de outro administrador
+* [RF 002] O usuário poderá gerenciar locações
+* [RF 003] O usuário poderá gerenciar dados de um imóvel
+* [RF 004] O usuário poderá gerenciar dados de um locatário (inquilino, empresa)
+* [RF 005] O usuário poderá gerenciar os fiadores dos inquilinos
+* [RF 006] O usuário poderá alterar status de imóvel (ocupado, desocupado)
+* [RF 007] O usuário poderá controlar pagamentos (se estão em dia)
+* [RF 008] O usuário poderá gerenciar condomínios
+* [RF 009] O usuário poderá gerenciar as imobiliárias responsáveis pelos condomínios
+* [RF 010] O usuário poderá gerenciar as despesas geradas pelos imóveis
+* [RF 011] O usuário poderá gerenciar as multas geradas por atraso de pagamento ou cancelamento de contrato
+* [RF 012] O usuário poderá enviar relatórios de erros/bugs ao administrador/desenvolvedor
+* [RF 013] O administrador poderá visualizar os usuários e os seus imóveis
+* [RF 014] O administrador poderá receber relatórios de erros dos usuários
+* [RF 015] O administrador poderá gerenciar dados de outro administrador
 
 ### Não-Funcionais
 
@@ -130,13 +127,13 @@ A seguir estão os requisitos não-funcionais do sistema:
 
 A imagem abaixo apresenta o diagrama de casos de uso do projeto:
 
-![imagemdiagramacasosusotcc](https://user-images.githubusercontent.com/31461616/42011159-98b86ff4-7a68-11e8-9cf6-94d879fb96d8.png)
+![diagrama_casos_uso_tcc](https://user-images.githubusercontent.com/31461616/42357889-6fa804a0-80b0-11e8-91e3-de83eca62a75.png)
 
 ### Entidade Relacionamento
 
 A imagem abaixo apresenta o diagrama entidade-relacionamento (ER) do projeto:
 
-![imagem_diagrama_er_tcc](https://user-images.githubusercontent.com/31461616/42185068-06dc6950-7e1e-11e8-9a4e-8eb2f0199e56.png)
+![imagem_diagrama_er_tcc](https://user-images.githubusercontent.com/31461616/42357922-95d7e7a8-80b0-11e8-83dc-abaddd76e38d.png)
 
 ## Linguagens e Tecnologias do Projeto
 
@@ -178,43 +175,43 @@ A seguir são apresentadas algumas das telas que o sistema possui até o momento
 
 * Tela de listagem de administradores:
 
-![print1tcc](https://user-images.githubusercontent.com/31461616/42012150-3124644c-7a6d-11e8-8d72-4339bcc36e46.png)
+![tela1tcc](https://user-images.githubusercontent.com/31461616/42357965-ca385406-80b0-11e8-842c-f4713a83b7ca.png)
 
 ***
 
 * Tela de listagem dos usuários na área administrativa:
 
-![print2tcc](https://user-images.githubusercontent.com/31461616/42012157-3859c7ca-7a6d-11e8-98fc-20ce5fd2ffc3.png)
+![tela2tcc](https://user-images.githubusercontent.com/31461616/42357976-d6ba1778-80b0-11e8-917c-bd379f565066.png)
 
 ***
 
-* Tela de listagem de imóveis do usuário (haverá a adição de mais um campo):
+* Tela de listagem de imóveis do usuário:
 
-![print3tcc](https://user-images.githubusercontent.com/31461616/42012163-3cbcb386-7a6d-11e8-850d-0686af6cb013.png)
-
-***
-
-* Tela de visualização de um imóvel (será ajustada e com imagem do imóvel):
-
-![print4tcc](https://user-images.githubusercontent.com/31461616/42012178-46daf35a-7a6d-11e8-9beb-6433562d89a2.png)
+![tela3tcc](https://user-images.githubusercontent.com/31461616/42358011-ff649e0a-80b0-11e8-98c6-22c443a4a1c6.png)
 
 ***
 
-* Tela de listagem das locações do usuário (o campo "locatário" está em branco até a implementação dos inquilinos):
+* Tela de visualização de um imóvel (terá a imagem do imóvel):
 
-![print5tcc](https://user-images.githubusercontent.com/31461616/42012183-4cd3ba94-7a6d-11e8-9357-159ee5516a2c.png)
-
-***
-
-* Tela de formulário de cadastro da locação (terá os campos de inserção do inquilino/empresa):
-
-![print6tcc](https://user-images.githubusercontent.com/31461616/42012188-53439994-7a6d-11e8-849c-ec3ae8a0ed99.png)
+![tela4tcc](https://user-images.githubusercontent.com/31461616/42358041-1996440e-80b1-11e8-96a9-6f6e92b5262e.png)
 
 ***
 
-* Tela de formulário de alteração da locação (terá os campos relacionados aos inquilinos/empresas):
+* Tela de listagem das locações do usuário:
 
-![print7tcc](https://user-images.githubusercontent.com/31461616/42012379-410db4c0-7a6e-11e8-9e4a-30fb167dc211.png)
+![tela5tcc](https://user-images.githubusercontent.com/31461616/42358079-3d2b7a06-80b1-11e8-8cfb-a0368ecf0ed7.png)
+
+***
+
+* Tela de formulário de cadastro da locação:
+
+![tela6tcc](https://user-images.githubusercontent.com/31461616/42358100-584583b8-80b1-11e8-8348-d5b50547f4b2.png)
+
+***
+
+* Tela de formulário de alteração da locação:
+
+![tela7tcc](https://user-images.githubusercontent.com/31461616/42358112-6625f21a-80b1-11e8-9d27-0d64e94e2e3b.png)
 
 ## Cronograma
 
@@ -260,19 +257,6 @@ A seguir são apresentadas algumas das telas que o sistema possui até o momento
 			<td></td>
 		</tr>
 <tr>
-			<td>Aprofundar conhecimento em PHP/Laravel e Android</td>
-                        <td></td>
-                        <td>x</td>
-                        <td>x</td>
-                        <td>x</td>
-                        <td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-<tr>
 			<td>Desenvolver área administrativa do sistema</td>
                         <td></td>
                         <td></td>
@@ -289,23 +273,10 @@ A seguir são apresentadas algumas das telas que o sistema possui até o momento
 			<td>Desenvolver CRUDs do sistema</td>
                         <td></td>
                         <td></td>
-                        <td>0</td>
-                        <td>0</td>
-                        <td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-<tr>
-			<td>Desenvolver relações entre entidades (chaves estrangeiras)</td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
                         <td>x</td>
                         <td>x</td>
-			<td>0</td>
+                        <td>0</td>
+			<td></td>
 			<td></td>
 			<td></td>
 			<td></td>
@@ -316,9 +287,9 @@ A seguir são apresentadas algumas das telas que o sistema possui até o momento
                         <td></td>
                         <td></td>
                         <td></td>
-                        <td>0</td>
-                        <td>0</td>
-			<td>0</td>
+                        <td>x</td>
+                        <td>x</td>
+			<td></td>
 			<td></td>
 			<td></td>
 			<td></td>
@@ -351,7 +322,7 @@ A seguir são apresentadas algumas das telas que o sistema possui até o momento
 			<td></td>
 		</tr>
 <tr>
-	<td>Desenvolver as telas (activies) do app Android</td>
+	<td>Desenvolver as telas (activities) do app Android</td>
                         <td></td>
                         <td></td>
                         <td></td>
@@ -393,9 +364,9 @@ A seguir são apresentadas algumas das telas que o sistema possui até o momento
 			<td>Documentar o sistema</td>
                         <td></td>
                         <td></td>
-                        <td>0</td>
-                        <td>0</td>
-                        <td>0</td>
+                        <td>x</td>
+                        <td>x</td>
+                        <td>x</td>
 			<td>0</td>
 			<td>0</td>
 			<td>0</td>
@@ -407,8 +378,8 @@ A seguir são apresentadas algumas das telas que o sistema possui até o momento
                         <td></td>
                         <td></td>
                         <td></td>
-                        <td>0</td>
-                        <td>0</td>
+                        <td>x</td>
+                        <td>x</td>
 			<td>0</td>
 			<td>0</td>
 			<td>0</td>
@@ -434,3 +405,9 @@ http://www.softwareimobiliariagratis.com.br/. Acesso em: 23/06/2018.
 
 Sistema para Administração de Locação de Imóveis (2018). Disponível em:
 https://www.uso.com.br/sistema-administracao-de-imoveis. Acesso em: 23/06/2018.
+
+Laravel - The PHP Framework For Web Artisans (2018). Disponível em:
+https://laravel.com/. Acesso em: 06/07/2018.
+
+W3Schools Online Web Tutorials (2018). Disponível em:
+https://www.w3schools.com/. Acesso em: 06/07/2018.
