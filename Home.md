@@ -45,10 +45,6 @@ A seguir é apresentado os objetivos específicos do projeto:
 * Desenvolver área administrativa do sistema
 * Desenvolver _CRUDs_ do sistema
 * Hospedar o sistema na web
-* Desenvolver web service de leitura (_select_) para acesso pelo _app_
-* Desenvolver web service de gravação (_insert_) para acesso pelo _app_
-* Desenvolver as telas (_activities_) do _app Android_
-* Desenvolver o _back-end_ (conexão com web service) do _app Android_
 * Testar e corrigir bugs
 * Documentar o sistema
 * Escrever artigo
@@ -115,11 +111,10 @@ A seguir está a lista dos requisitos funcionais do sistema:
 
 A seguir estão os requisitos não-funcionais do sistema:
 
-* [RNF 001] O servidor que hospeda o sistema deverá utilizar o _framework Laravel 5_
-* [RNF 002] O servidor que hospeda o sistema deverá utilizar o _Bootstrap 4_
-* [RNF 003] O aplicativo deverá estar sincronizado com o sistema web
-* [RNF 004] O sistema deverá ter acesso a internet
-* [RNF 005] O usuário necessitará autenticação para acesso
+* [RNF 001] O servidor que hospeda o sistema deverá utilizar o _Bootstrap 4_
+* [RNF 002] O aplicativo deverá estar sincronizado com o sistema web
+* [RNF 003] O sistema deverá ter acesso a internet
+* [RNF 004] O usuário necessitará autenticação para acesso
 
 ## Diagramas
 
@@ -262,7 +257,7 @@ A seguir são apresentadas algumas das telas que o sistema possui até o momento
                         <td></td>
                         <td>x</td>
                         <td>x</td>
-                        <td>0</td>
+                        <td>!</td>
 			<td></td>
 			<td></td>
 			<td></td>
@@ -275,7 +270,7 @@ A seguir são apresentadas algumas das telas que o sistema possui até o momento
                         <td></td>
                         <td>x</td>
                         <td>x</td>
-                        <td>0</td>
+                        <td>!</td>
 			<td></td>
 			<td></td>
 			<td></td>
@@ -296,66 +291,14 @@ A seguir são apresentadas algumas das telas que o sistema possui até o momento
 			<td></td>
 		</tr>
 <tr>
-			<td>Desenvolver web service de leitura (select) para acesso pelo app</td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-			<td>0</td>
-			<td>0</td>
-			<td>0</td>
-			<td></td>
-			<td></td>
-		</tr>
-<tr>
-			<td>Desenvolver web service de gravação (insert) para acesso pelo app</td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-			<td>0</td>
-			<td>0</td>
-			<td>0</td>
-			<td></td>
-			<td></td>
-		</tr>
-<tr>
-	<td>Desenvolver as telas (activities) do app Android</td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-			<td>0</td>
-			<td>0</td>
-			<td>0</td>
-			<td>0</td>
-			<td></td>
-		</tr>
-<tr>
-			<td>Desenvolver o back-end (conexão com web service) do app Android</td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-                        <td></td>
-			<td>0</td>
-			<td>0</td>
-			<td>0</td>
-			<td>0</td>
-			<td></td>
-		</tr>
-<tr>
 			<td>Testar e corrigir bugs</td>
                         <td></td>
                         <td></td>
                         <td>x</td>
                         <td>x</td>
                         <td>x</td>
-			<td>0</td>
-			<td>0</td>
+			<td>x</td>
+			<td>x</td>
 			<td>0</td>
 			<td>0</td>
 			<td></td>
