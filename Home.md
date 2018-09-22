@@ -113,8 +113,8 @@ A seguir estão os requisitos não-funcionais do sistema:
 
 * [RNF 001] O sistema deverá ter acesso a internet
 * [RNF 002] O sistema deverá utilizar o _framework Laravel_
-* [RNF 002] O usuário necessitará autenticação para acesso
-* [RNF 003] Todas as senhas devem ser criptografadas com _bcrypt_
+* [RNF 003] O usuário necessitará autenticação para acesso
+* [RNF 004] Todas as senhas devem ser criptografadas com _bcrypt_
 
 ## Diagramas
 
