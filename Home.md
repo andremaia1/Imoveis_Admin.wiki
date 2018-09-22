@@ -33,7 +33,7 @@ interessante, uma vez que essas pessoas costumam utilizar blocos de papel para e
 
 ### Geral
 
-Desenvolver um sistema web e um aplicativo _Android_ para pessoas que atuam no gerenciamento de imóveis, ou 
+Desenvolver um sistema web voltado para pessoas que atuam no gerenciamento de imóveis, ou 
 seja, que lucram com seus alugueis; permitindo que ela possa controlar suas ações e seu lucro de forma prática e eficaz.
 
 ### Específicos
@@ -91,30 +91,29 @@ A seguir são apresentados dois sistemas similares ao sistema que será desenvol
 
 A seguir está a lista dos requisitos funcionais do sistema:
 
-* [RF 001] O usuário visualizar a lista dos seus imóveis
-* [RF 002] O usuário poderá gerenciar locações
-* [RF 003] O usuário poderá gerenciar dados de um imóvel
-* [RF 004] O usuário poderá gerenciar dados de um locatário (inquilino, empresa)
-* [RF 005] O usuário poderá gerenciar os fiadores dos inquilinos
-* [RF 006] O usuário poderá alterar status de imóvel (ocupado, desocupado)
-* [RF 007] O usuário poderá controlar pagamentos (se estão em dia)
+* **[RF 001] O usuário visualizar a lista dos seus imóveis**
+* **[RF 002] O usuário poderá gerenciar locações**
+* **[RF 003] O usuário poderá gerenciar dados de um imóvel**
+* **[RF 004] O usuário poderá gerenciar dados de um locatário (inquilino, empresa)**
+* **[RF 005] O usuário poderá gerenciar os fiadores dos inquilinos**
+* **[RF 006] O usuário poderá alterar status de imóvel (ocupado, desocupado)**
+* **[RF 007] O usuário poderá controlar pagamentos (se estão em dia)**
 * [RF 008] O usuário poderá gerenciar condomínios
 * [RF 009] O usuário poderá gerenciar as imobiliárias responsáveis pelos condomínios
-* [RF 010] O usuário poderá gerenciar as despesas geradas pelos imóveis
+* **[RF 010] O usuário poderá gerenciar as despesas geradas pelos imóveis**
 * [RF 011] O usuário poderá gerenciar as multas geradas por atraso de pagamento ou cancelamento de contrato
 * [RF 012] O usuário poderá enviar relatórios de erros/bugs ao administrador/desenvolvedor
 * [RF 013] O administrador poderá visualizar os usuários e os seus imóveis
 * [RF 014] O administrador poderá receber relatórios de erros dos usuários
-* [RF 015] O administrador poderá gerenciar dados de outro administrador
+* **[RF 015] O administrador poderá gerenciar dados de outro administrador**
 
 ### Não-Funcionais
 
 A seguir estão os requisitos não-funcionais do sistema:
 
-* [RNF 001] O servidor que hospeda o sistema deverá utilizar o _Bootstrap 4_
-* [RNF 002] O aplicativo deverá estar sincronizado com o sistema web
-* [RNF 003] O sistema deverá ter acesso a internet
-* [RNF 004] O usuário necessitará autenticação para acesso
+* [RNF 001] O sistema deverá ter acesso a internet
+* [RNF 002] O usuário necessitará autenticação para acesso
+* [RNF 003] Todas as senhas devem ser criptografadas com _bcrypt_
 
 ## Diagramas
 
