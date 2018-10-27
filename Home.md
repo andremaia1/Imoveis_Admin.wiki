@@ -103,7 +103,7 @@ A seguir está a lista dos requisitos funcionais do sistema:
 * **[RF 010] O usuário poderá gerenciar as despesas geradas pelos imóveis**
 * **[RF 011] O usuário poderá gerenciar as multas geradas por atraso de pagamento ou cancelamento de contrato**
 * [RF 012] O usuário poderá enviar relatórios de erros/bugs ao administrador/desenvolvedor
-* [RF 013] O administrador poderá visualizar os usuários e os seus imóveis
+* **[RF 013] O administrador poderá visualizar os usuários e os seus imóveis**
 * [RF 014] O administrador poderá receber relatórios de erros dos usuários
 * **[RF 015] O administrador poderá gerenciar dados de outro administrador**
 
@@ -136,8 +136,6 @@ A imagem abaixo apresenta o diagrama entidade-relacionamento (ER) do projeto:
 
 A seguir são listadas as linguagens de programação utilizadas no desenvolvimento do sistema:
 
-* [Java 8](https://www.java.com/pt_BR/)
-
 * [PHP 7.2.3](https://secure.php.net/)
 
 * [HTML 5](https://www.w3schools.com/html/)
@@ -161,8 +159,6 @@ A seguir são listadas as tecnologias utilizadas no desenvolvimento do sistema:
 * [Bootstrap 4.1.0](https://getbootstrap.com/)
 
 * [JQuery 3.3.1](https://jquery.com/)
-
-* [Android 8.1](https://www.android.com/)
 
 ## Telas do Sistema
 
