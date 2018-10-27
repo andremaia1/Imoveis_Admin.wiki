@@ -98,10 +98,10 @@ A seguir está a lista dos requisitos funcionais do sistema:
 * **[RF 005] O usuário poderá gerenciar os fiadores dos inquilinos**
 * **[RF 006] O usuário poderá alterar status de imóvel (ocupado, desocupado)**
 * **[RF 007] O usuário poderá controlar pagamentos (se estão em dia)**
-* [RF 008] O usuário poderá gerenciar condomínios
-* [RF 009] O usuário poderá gerenciar as imobiliárias responsáveis pelos condomínios
+* **[RF 008] O usuário poderá gerenciar condomínios
+* **[RF 009] O usuário poderá gerenciar as imobiliárias responsáveis pelos condomínios
 * **[RF 010] O usuário poderá gerenciar as despesas geradas pelos imóveis**
-* [RF 011] O usuário poderá gerenciar as multas geradas por atraso de pagamento ou cancelamento de contrato
+* **[RF 011] O usuário poderá gerenciar as multas geradas por atraso de pagamento ou cancelamento de contrato
 * [RF 012] O usuário poderá enviar relatórios de erros/bugs ao administrador/desenvolvedor
 * [RF 013] O administrador poderá visualizar os usuários e os seus imóveis
 * [RF 014] O administrador poderá receber relatórios de erros dos usuários
