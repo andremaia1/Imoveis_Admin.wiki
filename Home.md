@@ -323,9 +323,9 @@ A seguir são apresentadas algumas das telas que o sistema possui até o momento
                         <td></td>
                         <td>x</td>
                         <td>x</td>
-			<td>0</td>
-			<td>0</td>
-			<td>0</td>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
 			<td>0</td>
 			<td></td>
 		</tr>
