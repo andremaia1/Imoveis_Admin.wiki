@@ -253,7 +253,7 @@ A seguir são apresentadas algumas das telas que o sistema possui até o momento
                         <td></td>
                         <td>x</td>
                         <td>x</td>
-                        <td>!</td>
+                        <td>x</td>
 			<td></td>
 			<td></td>
 			<td></td>
@@ -266,7 +266,7 @@ A seguir são apresentadas algumas das telas que o sistema possui até o momento
                         <td></td>
                         <td>x</td>
                         <td>x</td>
-                        <td>!</td>
+                        <td>x</td>
 			<td></td>
 			<td></td>
 			<td></td>
